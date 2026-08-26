@@ -1,0 +1,11 @@
+{
+  "name": "com.ejr.chatgpt",
+  "productName": "ChatGPT (EJR)",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Lightweight Electron wrapper for chatgpt.com on Linux with a stable X11 window identity",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  }
+}
